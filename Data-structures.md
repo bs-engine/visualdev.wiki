@@ -8,7 +8,7 @@
 {
     "name": String,  // 实体名称，使用英文
     "description": String, // 实体说明
-    "fields": {  // 实体字段
+    "props": {  // 实体属性
         ["name"]: {
             "description": String, // 字段说明
             "type": Boolean | String | Number | Object | Array | BSEngineObject, // 字段数据类型，支持基本类型和系统相关业务类型
@@ -31,6 +31,11 @@
                 }
             ]
         }
-    ]
+    ],
+    "events": {  // 事件
+        ["eventName"]: {
+            args: {}
+        }
+    }
 }
 ```
