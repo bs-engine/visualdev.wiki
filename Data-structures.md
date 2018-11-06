@@ -29,12 +29,16 @@
                     "required": Boolean, // 是否必要
                     "verification": [] // 参数校验
                 }
-            ]
+            ],
+            "script": String  // 方法脚本，DSL描述（暂未确定DSL），最终编译为目标代码（JS，Go，Java...）
         }
     ],
     "events": {  // 事件
         ["eventName"]: {
-            args: {}
+            args: {
+                Id: Integer, // 实体ID
+                //... 根据需要增加其他参数
+            }
         }
     }
 }
