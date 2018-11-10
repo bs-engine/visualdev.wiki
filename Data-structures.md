@@ -17,7 +17,7 @@
             "required": Boolean
         }
     },
-    "methods":[  //  实体方法
+    "actions":[  //  实体行为
         {
             "name": String,  // 方法名称
             "description": String, // 方法说明
