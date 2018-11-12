@@ -8,15 +8,16 @@
 {
     "name": String,  // 实体名称，使用英文
     "description": String, // 实体说明
-    "props": {  // 实体属性
-        ["name"]: {
+    "props": [  // 实体属性
+        {
+            "name": String, // 属性名称
             "description": String, // 字段说明
             "type": Boolean | String | Number | Object | Array | BSEngineObject, // 字段数据类型，支持基本类型和系统相关业务类型
             "verification":[  // 数据校验，在Get或Set时使用
             ],
             "required": Boolean
         }
-    },
+    ],
     "actions":[  //  实体行为
         {
             "name": String,  // 方法名称
@@ -37,13 +38,15 @@
             } 
         }
     ],
-    "events": {  // 事件
-        ["eventName"]: {
+    "events": [  // 事件
+        {
+            name: String,        // 事件名称
+            description: String, // 事件描述
             args: {
                 Id: Integer, // 实体ID
                 //... 根据需要增加其他参数
             }
         }
-    }
+    ]
 }
 ```
