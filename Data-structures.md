@@ -51,7 +51,8 @@
     "enum": [  // 枚举，一般用于实体的状态描述
         {
             "name": String,  // 名称
-            "value": Number  // 值，总是使用数字（整数）
+            "value": Number,  // 值，总是使用数字（整数）
+            "description": String // 枚举的说明
         }
     ]
 }
