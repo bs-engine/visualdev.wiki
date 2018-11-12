@@ -40,12 +40,18 @@
     ],
     "events": [  // 事件
         {
-            name: String,        // 事件名称
-            description: String, // 事件描述
-            args: {
-                Id: Integer, // 实体ID
+            "name": String,        // 事件名称
+            "description": String, // 事件描述
+            "args": {
+                "Id": Integer, // 事件参数总是存在实体ID
                 //... 根据需要增加其他参数
             }
+        }
+    ],
+    "enum": [  // 枚举，一般用于实体的状态描述
+        {
+            "name": String,  // 名称
+            "value": Number  // 值，总是使用数字（整数）
         }
     ]
 }
