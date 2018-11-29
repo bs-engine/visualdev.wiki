@@ -34,7 +34,7 @@
             "script": String,  // 方法脚本，DSL描述（暂未确定DSL，语法格式采用Go和JS的相同部分，因为最初版本将只支持JS和GO语言），最终编译为目标代码（JS，Go，Java...）
             "trigger": {  // 行为完成后触发的事件
                 "success": [String], // 行为完成成功后触发的事件列表
-                "fail": [String] //行为失败时触发的时间列表
+                "fail": [String] //行为失败时触发的事件列表
             } 
         }
     ],
